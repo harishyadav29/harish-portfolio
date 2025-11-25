@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/harish-portfolio/static/css/main.64923fb8.css",
+    "main.js": "/harish-portfolio/static/js/main.08d27804.js",
+    "static/js/453.aab428f0.chunk.js": "/harish-portfolio/static/js/453.aab428f0.chunk.js",
+    "index.html": "/harish-portfolio/index.html",
+    "main.64923fb8.css.map": "/harish-portfolio/static/css/main.64923fb8.css.map",
+    "main.08d27804.js.map": "/harish-portfolio/static/js/main.08d27804.js.map",
+    "453.aab428f0.chunk.js.map": "/harish-portfolio/static/js/453.aab428f0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.64923fb8.css",
+    "static/js/main.08d27804.js"
+  ]
+}
